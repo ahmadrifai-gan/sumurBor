@@ -20,7 +20,6 @@ const { title = 'Sumur Bor Bali - Jasa Pengeboran Sumur Berkualitas', descriptio
     <meta name="keywords" content="sumur bor, sumur air, bali, jasa pengeboran, air bersih" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -39,42 +38,42 @@ const { title = 'Sumur Bor Bali - Jasa Pengeboran Sumur Berkualitas', descriptio
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script>
-      // Smooth scroll untuk semua link anchor
-      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-          const href = this.getAttribute('href');
-          if (href === '#') return;
+      // Smooth scroll untuk semua link anchor dengan id yang valid
+      document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach(anchor => {
+          anchor.addEventListener('click', function (e) {
+            const href = this.getAttribute('href');
+            const target = document.querySelector(href);
+            
+            if (target) {
+              e.preventDefault();
+              target.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+              });
+            }
+          });
+        });
+
+        // Active navbar link on scroll
+        window.addEventListener('scroll', () => {
+          let current = '';
+          const sections = document.querySelectorAll('section[id]');
           
-          e.preventDefault();
-          const target = document.querySelector(href);
-          if (target) {
-            target.scrollIntoView({
-              behavior: 'smooth',
-              block: 'start'
-            });
-          }
-        });
-      });
+          sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            if (window.pageYOffset >= sectionTop - 300) {
+              current = section.getAttribute('id');
+            }
+          });
 
-      // Active navbar link on scroll
-      window.addEventListener('scroll', () => {
-        let current = '';
-        const sections = document.querySelectorAll('section[id]');
-        
-        sections.forEach(section => {
-          const sectionTop = section.offsetTop;
-          const sectionHeight = section.clientHeight;
-          if (window.pageYOffset >= sectionTop - 300) {
-            current = section.getAttribute('id');
-          }
-        });
-
-        document.querySelectorAll('.nav-link').forEach(link => {
-          link.classList.remove('active');
-          const href = link.getAttribute('href');
-          if (href === '#' + current && current !== '') {
-            link.classList.add('active');
-          }
+          document.querySelectorAll('.nav-link').forEach(link => {
+            link.classList.remove('active');
+            const href = link.getAttribute('href');
+            if (href === '#' + current && current !== '') {
+              link.classList.add('active');
+            }
+          });
         });
       });
     </script>
