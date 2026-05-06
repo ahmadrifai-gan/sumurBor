@@ -1,0 +1,171 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Hubungi Kami - Sumur Bor Bali">
+  <section class="contact-hero">
+    <div class="container">
+      <h1>Hubungi Kami</h1>
+      <p>Siap membantu Anda dengan solusi pengeboran sumur terbaik</p>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <div class="contact-form">
+          <h2>Kirim Pesan</h2>
+          <form>
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Nomor Telepon</label>
+              <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+              <label for="address">Alamat Lokasi</label>
+              <input type="text" id="address" name="address" placeholder="Desa, Kecamatan, Kabupaten" required>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Layanan yang Diinginkan</label>
+              <select id="service" name="service" required>
+                <option value="">-- Pilih Layanan --</option>
+                <option value="pengeboran-baru">Pengeboran Sumur Baru</option>
+                <option value="perbaikan">Perbaikan & Pemeliharaan</option>
+                <option value="konsultasi">Konsultasi & Survey</option>
+                <option value="instalasi-pompa">Instalasi Pompa Air</option>
+                <option value="lainnya">Lainnya</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="5" placeholder="Jelaskan kebutuhan Anda secara detail..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          </form>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+          <h2>Informasi Kontak</h2>
+
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div class="info-content">
+              <h3>Alamat Kantor</h3>
+              <p>Jl. Raya Padang Luwih No. 45<br>
+              Ubud, Bali 80571<br>
+              Indonesia</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div class="info-content">
+              <h3>Telepon</h3>
+              <p><strong>+62 812-345-678</strong><br>
+              <small>(Senin - Jumat 08:00 - 17:00)</small></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">📱</div>
+            <div class="info-content">
+              <h3>WhatsApp</h3>
+              <p><a href="https://wa.me/62812345678" target="_blank">+62 812-345-678</a><br>
+              <small>Respon cepat 24/7</small></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div class="info-content">
+              <h3>Email</h3>
+              <p><a href="mailto:info@sumurborbali.com">info@sumurborbali.com</a><br>
+              <small>Kami balas dalam 24 jam</small></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">🕐</div>
+            <div class="info-content">
+              <h3>Jam Operasional</h3>
+              <p><strong>Senin - Jumat</strong><br>08:00 - 17:00<br>
+              <strong>Sabtu</strong><br>08:00 - 12:00<br>
+              <strong>Minggu</strong><br>Libur</p>
+            </div>
+          </div>
+
+          <div class="cta-box">
+            <h3>Layanan Darurat</h3>
+            <p>Ada sumur yang bermasalah di hari Minggu atau hari libur?</p>
+            <p><strong>Hubungi: +62 812-345-678</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section">
+    <div class="container">
+      <h2>Lokasi Kami</h2>
+      <div class="map-placeholder">
+        <p>📍 Kantor Sumur Bor Bali<br>Jl. Raya Padang Luwih No. 45, Ubud, Bali</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <h2>Pertanyaan Umum</h2>
+      
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>Berapa lama proses pengeboran?</h3>
+          <p>Waktu pengeboran tergantung kedalaman sumur. Rata-rata 3-7 hari untuk sumur kedalaman 30-60 meter. Sumur yang lebih dalam memerlukan waktu lebih lama.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Apakah ada garansi?</h3>
+          <p>Ya, kami memberikan garansi 2 tahun untuk setiap pekerjaan pengeboran. Garansi mencakup perbaikan gratis jika terjadi kerusakan akibat kesalahan teknis kami.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Bagaimana cara menghubungi untuk konsultasi?</h3>
+          <p>Anda bisa menghubungi kami melalui telepon, WhatsApp, atau email. Tim kami siap memberikan konsultasi gratis dan menjawab semua pertanyaan Anda.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Apa saja material yang digunakan?</h3>
+          <p>Kami menggunakan pipa PVC atau besi galvanis berkualitas premium, pompa dari produsen terpercaya, dan material lainnya sesuai standar industri.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Apakah ada biaya tambahan yang tersembunyi?</h3>
+          <p>Tidak. Kami memberikan penawaran harga yang jelas dan transparan. Tidak ada biaya tambahan yang tidak sesuai dengan penawaran awal.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Bagaimana jika sumur saya rusak?</h3>
+          <p>Hubungi kami untuk survey. Kami akan mendiagnosis masalah dan memberikan solusi perbaikan yang sesuai dengan kerusakan yang terjadi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
